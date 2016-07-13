@@ -17,8 +17,8 @@ First argument: Model file to convert. Can be any type of path ending in the des
 Second argument: Location where to place the new model file. Creates directory structure if it doesn't exist yet. If not specified, places the new file next to the old one.  
 
 **Other arguments**:  
-`embed-textures` `et` Embeds textures into the model file itself. Default off. If this is not called the converter will create a directory with the same name as the model inside the converter target location and copy the texture files required by the model there if not already present.  
+`-embed-textures` `-et` Embeds textures into the model file itself. Default off. If this is not called the converter will create a directory with the same name as the model inside the converter target location and copy the texture files required by the model there if not already present.  
 
-`no-collapse` `cn` Collapse nodes / graph. Default on.  
+`-no-collapse` `-cn` Collapse nodes / graph. Default on.  
 
-`no-center` `cc` Calculate local center of the object to use in the Jopnal Engine. Default on.  
+`-no-center` `-cc` Calculate local center of the object to use in the Jopnal Engine. Default on.  
