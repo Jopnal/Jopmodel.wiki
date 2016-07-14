@@ -28,7 +28,7 @@ See more about these topics [here](https://github.com/Jopnal/Jopnal/wiki/Materia
 
 Array of mesh objects used by the model. Each one these includes:  
 - `material`, material index.  
-- `type`,  
+- `type`, type of mesh primitives. 0 = triangle, 1 = lines, 2 = points.    
 - `components`, Bitfield describing positions, texture coordinates, normals, tangents, vertex colours.  
 - `start`, start location of the mesh data in the binary data as bytes.  
 - `length`, length of the mesh data in the binary data as bytes.  
@@ -41,7 +41,7 @@ Array of mesh objects used by the model. Each one these includes:
 
 Recursive object of objects. Includes all the nodes of the model.
 - `scale`, array of scaling in X, Y, Z dimensions.  
-- `rotation`, array of rotations in W, X, Y, Z dimensions.  
+- `rotation`, array of quaternion components in W, X, Y, Z.  
 - `position`, array of positions in X, Y, Z dimensions.  
 - `meshes`, array of mesh indices.  
 
