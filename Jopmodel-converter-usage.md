@@ -1,5 +1,5 @@
 Jopmodel converter is used to convert the users model files into model files that are usable by the Jopnal Engine.
-These model files end with > dfgdfg
+These model files end with ".jop".
 The converter is used from the command line.
 
 In the current version the name of the new model file will have the same name as the original model.
