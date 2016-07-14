@@ -12,6 +12,6 @@ Example: `konv models\model1\model1.obj assets\models -et -cn`
 
 - `-embed-textures` `-et` Embeds textures into the model file itself. Default off. If this is not called the converter will create a directory with the same name as the model in to the converter target location and copy the texture files required by the model there, if not already present.  
 
-- `-no-collapse` `-cn` Collapse nodes / graph. Default on.  
+- `-no-collapse` `-cn` Collapse nodes / graph. Default on. See [here](https://github.com/Jopnal/Jopmodel/wiki/Jopmodel-file-format#rootnode) for more information.  
 
 - `-no-center` `-cc` Calculate local center of the object to use in the Jopnal Engine. Default on.  
