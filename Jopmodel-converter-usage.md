@@ -9,7 +9,8 @@ The converter tries to find all the texture files required by the model. The con
 ### Usage:
 From the command line, navigate to the location of the converter executable or call the executable via a path.
 
-Arguments  
+### Arguments:  
+
 **Required**  
 First argument: Model file to convert. Can be any type of path ending in the desired file.
 
