@@ -7,7 +7,8 @@ The converter tries to find all the texture files required by the model. The con
 
 
 ### Usage:
-From the command line, navigate to the location of the converter executable or call the executable via a path.
+From the command line, navigate to the location of the converter executable or call the executable via a path. Specify the model file to convert and, (if wanted), specify additional parameters.  
+Example: `konv models\model1\model1.obj assets\models -et -cn`  
 
 ### Arguments:  
 
@@ -23,6 +24,3 @@ Second argument: Location where to place the new model file. Creates directory s
 `-no-collapse` `-cn` Collapse nodes / graph. Default on.  
 
 `-no-center` `-cc` Calculate local center of the object to use in the Jopnal Engine. Default on.  
-
-Finish  
-Wait for the converter to do its job. This might take anything between less than a second to several minutes, depending on the complexity of the model.
