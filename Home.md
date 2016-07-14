@@ -5,5 +5,5 @@ These model files end with ".jop". The new model file will have the same name as
 
 The converter tries to find all the texture files required by the model. The converter looks for these from the same directory as the original model file, and from all of its sub-directories. The converter copies these files into a folder with same name as the model under the target location, unless [`embed-textures`](https://github.com/Jopnal/Jopmodel/wiki/Jopmodel-converter-usage#arguments) is used. If used, the textures files will be written inside the new model file.  
 
-[Usage](https://github.com/Jopnal/Jopmodel/wiki/Jopmodel-converter-usage)
+### [Usage](https://github.com/Jopnal/Jopmodel/wiki/Jopmodel-converter-usage)
 
