@@ -7,9 +7,9 @@ The converter tries to find all the texture files required by the model. The con
 
 
 ### Usage:
-1. Either navigate to the location of the converter executable or call the executable via a path.
+From the command line, navigate to the location of the converter executable or call the executable via a path.
 
-2. Arguments  
+Arguments  
 **Required**  
 First argument: Model file to convert. Can be any type of path ending in the desired file.
 
@@ -23,5 +23,5 @@ Second argument: Location where to place the new model file. Creates directory s
 
 `-no-center` `-cc` Calculate local center of the object to use in the Jopnal Engine. Default on.  
 
-3. Finish  
+Finish  
 Wait for the converter to do its job. This might take anything between less than a second to several minutes, depending on the complexity of the model.
