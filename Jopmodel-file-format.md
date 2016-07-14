@@ -46,4 +46,4 @@ Recursive object of objects. Includes all the nodes of the model.
 - `meshes`, array of mesh indices.  
 
 ### **`binary data`**  
-Rest of the file is in binary including meshes of the model and, if specified, textures of the model.
+Rest of the file is in binary containing meshes of the model and, if specified, also the textures of the model.
