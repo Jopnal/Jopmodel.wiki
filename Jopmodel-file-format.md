@@ -2,7 +2,7 @@ Jopnal Engine uses Jopmodel files as model files. These are files that end with 
 
 ### **`textures`**  
 
-An object with internal paths, for the engine to use, of all the textures used by the model. Each one of these include:
+An object with internal paths, for the engine to use, of all the textures used by the model. Empty if the model has no external textures. Each one of these include:
 - Either `path` with the same internal path, or `start` and `length` if the texture is embedded into the file. These are in bytes.  
 - `wrapmode`, how the texture should wrap around the model.  
 - `srgb`, use sRGB colour space.  
@@ -20,7 +20,7 @@ An array of material objects. Each object includes:
 - `reflection` array: four groups of four floats. Each group includes R, G, B, A values. Groups in order: Ambient, Diffuse, Specular, Emissive.  
 - `shininess`, shininess value.  
 - `reflectivity`, reflectivity value.  
-- `textures` object: includes all textures this material uses, again with internal paths. Each one of these includes the texture type.  
+- `textures` object: includes all textures this material uses, again with internal paths. Each one of these includes the texture type. Empty if the model has no external textures.  
 
 See more about these topics [here](https://github.com/Jopnal/Jopnal/wiki/Material).  
 
