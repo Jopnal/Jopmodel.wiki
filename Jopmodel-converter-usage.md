@@ -1,10 +1,10 @@
 Jopmodel converter is used to convert the users model files into model files that are usable by the Jopnal Engine.
-
+These model files end with > dfgdfg
 The converter is used from the command line.
 
+In the current version the name of the new model file will have the same name as the original model.
 
-The converter tries to find all the texture files required by the model. The converter looks for these from the same directory as the original model file, and from all of its sub-directories. The converter copies these files into a folder with same name as the model under the target location, unless `-et` is used.  
-
+The converter tries to find all the texture files required by the model. The converter looks for these from the same directory as the original model file, and from all of its sub-directories. The converter copies these files into a folder with same name as the model under the target location, unless `embed-textures` is used.  
 
 
 ### Usage:
