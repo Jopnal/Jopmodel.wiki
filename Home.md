@@ -7,3 +7,4 @@ The converter tries to find all the texture files required by the model. The con
 
 ### [Usage](https://github.com/Jopnal/Jopmodel/wiki/Jopmodel-converter-usage)
 
+### [.jop file format](https://github.com/Jopnal/Jopmodel/wiki/Jopmodel-file-format)
