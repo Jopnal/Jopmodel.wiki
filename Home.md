@@ -1,7 +1,7 @@
 **Jopnal Model Converter:**
 
 Jopmodel converter is used to convert the users model files into model files that are usable by the Jopnal Engine.
-These model files end with ".jop". These files are designed to be easy to modify and extremely fast to load in the Jopnal Engine.  
+These model files end with ".jopm". These files are designed to be easy to modify and extremely fast to load in the Jopnal Engine.  
 
 ### Basic principle  
 The converter will copy the contents of a designated model file and produce a new file compatible with the Jopnal Engine, according to the user-given parameters.  
