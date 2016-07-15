@@ -46,4 +46,4 @@ Recursive object of objects. Includes all the nodes of the model.
 - `meshes`, array of mesh indices.  
 
 ### **`binary data`**  
-Rest of the file is in binary containing meshes of the model and, if specified, also the textures of the model.
+Rest of the file is in binary containing meshes of the model and, if specified, also the textures of the model. User should not modify this data as it is created by the Jopnal Model converter and handled by the Jopnal engine.
