@@ -1,5 +1,5 @@
 Jopnal Engine uses Jopmodel files as model files. These are files that end with ".jop". They are json / binary hybrids designed to be easy to modify and extremely fast to load in the Jopnal engine.  
-## **Contents**  
+## **File contents**  
 ### **`textures`**  
 
 An object with internal paths, for the engine to use, of all the textures used by the model. Empty if the model has no external textures. Each one of these include:
