@@ -10,8 +10,8 @@ An object with internal paths, for the engine to use, of all the textures used b
 
 ### **`globalbb`**  
 
-- First three floats representing smallest X, Y, Z axis points.
-- Second three float representing largest X, Y, Z axis points.
+- First three floats representing smallest X, Y, Z dimension points.
+- Second three float representing largest X, Y, Z dimension points.
 
 ### **`materials`**  
 
@@ -35,7 +35,7 @@ Array of mesh objects used by the model. Each one these includes:
 - `startIndex`, start location of the mesh index data in the binary data as bytes.  
 - `lengthIndex`, length of the mesh index data in the binary data as bytes.  
 - `sizeIndex`, size of each element in the index data as bytes.  
-- `aabb`, bounding box of the mesh. First three floats representing smallest X, Y, Z axis points. Second three float representing largest X, Y, Z axis points.  
+- `aabb`, bounding box of the mesh. First three floats representing smallest X, Y, Z dimension points. Second three float representing largest X, Y, Z dimension points.  
 
 ### **`rootnode`**  
 
