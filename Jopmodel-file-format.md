@@ -1,4 +1,4 @@
-Jopnal Engine uses Jopmodel files as model files. These are files that end with ".jop". They are json / binary hybrids.  
+Jopnal Engine uses Jopmodel files as model files. These are files that end with ".jop". They are json / binary hybrids designed to be easy to modify and extremely fast to load in the Jopnal engine.  
 ## **Contents**  
 ### **`textures`**  
 
