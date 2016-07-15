@@ -10,8 +10,8 @@ An object with internal paths, for the engine to use, of all the textures used b
 
 ### **`globalbb`**  
 
-- First three floats representing smallest X, Y, Z dimension points.
-- Second three float representing largest X, Y, Z dimension points.
+- First three floats represent the smallest X, Y, Z dimension points.
+- Second three floats represent the largest X, Y, Z dimension points.
 
 ### **`materials`**  
 
