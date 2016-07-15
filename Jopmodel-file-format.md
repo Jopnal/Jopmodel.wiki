@@ -1,4 +1,4 @@
-Jopnal Engine uses Jopmodel files as model files. These are files that end with ".jop". They are json / binary hybrids designed to be easy to modify and extremely fast to load in the Jopnal engine.  
+Jopnal Engine uses Jopmodel files as model files. These are files that end with ".jopm". They are json / binary hybrids designed to be easy to modify and extremely fast to load in the Jopnal Engine.  
 ## **File contents**  
 ### **`textures`**  
 
@@ -46,4 +46,4 @@ Recursive object of objects. Includes all the nodes of the model.
 - `meshes`, array of mesh indices.  
 
 ### **`binary data`**  
-Rest of the file is in binary containing meshes of the model and, if specified, also the textures of the model. User should not modify this data as it is created by the Jopnal Model converter and handled by the Jopnal engine.
+Rest of the file is in binary containing meshes of the model and, if specified, also the textures of the model. User should not modify this data as it is created by the Jopnal Model converter and handled by the Jopnal Engine.
