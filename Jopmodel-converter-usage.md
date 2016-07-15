@@ -1,6 +1,6 @@
 ### Usage:
 The converter is used from the command line. Call the executable with desired parameters. Both relative and absolute paths can be used.  
-Example: `konv models\model1\model1.obj assets\models -et -cn`  
+Example: `jopmodel.exe models\model1\model1.obj assets\models -et -cn`  
 
 ### Arguments:  
 
