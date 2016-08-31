@@ -11,4 +11,4 @@ The converter will copy the contents of a designated model file and produce a ne
 
 ### [Usage](https://github.com/Jopnal/Jopmodel/wiki/Jopmodel-converter-usage)
 
-### [.jop file format](https://github.com/Jopnal/Jopmodel/wiki/Jopmodel-file-format)
+### [.jopm file format](https://github.com/Jopnal/Jopmodel/wiki/Jopmodel-file-format)
